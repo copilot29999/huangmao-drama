@@ -27,6 +27,23 @@
 
 域名对不上的网站、私聊发来的安装包和「兑换码」，都不是黄猫短剧官方渠道。
 
+## 官方片源插件（影视 TV / FongMi）
+
+给「影视 TV（FongMi）」这类播放器用的黄猫短剧官方片源，代码就在本仓库 [`fongmi/`](fongmi/)，可以直接看源码。
+
+配置地址：
+
+```
+https://raw.githubusercontent.com/copilot29999/huangmao-drama/main/fongmi/huangmao_config.json
+```
+
+用法：安卓装好影视 TV，在设置里启用 QuickJS 模组，把上面的地址填进「点播配置」。
+
+- 内容：黄猫原创短剧，分推荐、最新、热播三个分类，支持搜索。
+- 只播放每部剧的**免费第 1 集**；后续剧集请到官网 <https://www.huangmaodj.com> 观看。
+- 首次播放会自动建立一个游客身份（和打开官网时一样），不需要注册，不需要填任何信息。
+- 仅限 18 岁以上。
+
 ## 按题材直接看
 
 [人妻](https://www.huangmaodj.com/tag/%E4%BA%BA%E5%A6%BB?utm_source=github) · [御姐](https://www.huangmaodj.com/tag/%E5%BE%A1%E5%A7%90?utm_source=github) · [熟女](https://www.huangmaodj.com/tag/%E7%86%9F%E5%A5%B3?utm_source=github) · [黑丝](https://www.huangmaodj.com/tag/%E9%BB%91%E4%B8%9D?utm_source=github) · [古装](https://www.huangmaodj.com/tag/%E5%8F%A4%E8%A3%85?utm_source=github) · [后宫](https://www.huangmaodj.com/tag/%E5%90%8E%E5%AE%AB?utm_source=github) · [修仙](https://www.huangmaodj.com/tag/%E4%BF%AE%E4%BB%99?utm_source=github) · [双修](https://www.huangmaodj.com/tag/%E5%8F%8C%E4%BF%AE?utm_source=github) · [都市](https://www.huangmaodj.com/tag/%E9%83%BD%E5%B8%82?utm_source=github) · [办公室](https://www.huangmaodj.com/tag/%E5%8A%9E%E5%85%AC%E5%AE%A4?utm_source=github) · [护士](https://www.huangmaodj.com/tag/%E6%8A%A4%E5%A3%AB?utm_source=github) · [空姐](https://www.huangmaodj.com/tag/%E7%A9%BA%E5%A7%90?utm_source=github) · [女仆](https://www.huangmaodj.com/tag/%E5%A5%B3%E4%BB%86?utm_source=github) · [Cosplay](https://www.huangmaodj.com/tag/Cosplay?utm_source=github) · [纯爱](https://www.huangmaodj.com/tag/%E7%BA%AF%E7%88%B1?utm_source=github) · [反差](https://www.huangmaodj.com/tag/%E5%8F%8D%E5%B7%AE?utm_source=github) · [NTR](https://www.huangmaodj.com/tag/NTR?utm_source=github) · [第一视角](https://www.huangmaodj.com/tag/%E7%AC%AC%E4%B8%80%E8%A7%86%E8%A7%92?utm_source=github) · [动漫](https://www.huangmaodj.com/tag/%E5%8A%A8%E6%BC%AB?utm_source=github) · [里番](https://www.huangmaodj.com/tag/%E9%87%8C%E7%95%AA?utm_source=github) · [番剧](https://www.huangmaodj.com/tag/%E7%95%AA%E5%89%A7?utm_source=github) · [3D](https://www.huangmaodj.com/tag/3D?utm_source=github) · [AI漫剧](https://www.huangmaodj.com/tag/AI%E6%BC%AB%E5%89%A7?utm_source=github) · [爽剧](https://www.huangmaodj.com/tag/%E7%88%BD%E5%89%A7?utm_source=github) · [霸总](https://www.huangmaodj.com/tag/%E9%9C%B8%E6%80%BB?utm_source=github) · [穿越](https://www.huangmaodj.com/tag/%E7%A9%BF%E8%B6%8A?utm_source=github) · [悬疑推理](https://www.huangmaodj.com/tag/%E6%82%AC%E7%96%91%E6%8E%A8%E7%90%86?utm_source=github) · [脑洞](https://www.huangmaodj.com/tag/%E8%84%91%E6%B4%9E?utm_source=github)
@@ -65,7 +82,7 @@
 
 ## 关于 GitHub 上的第三方项目
 
-黄猫短剧没有授权任何第三方客户端、插件或「破解版」「去广告版」。本仓库只放官方入口和说明，不提供安装包。
+除本仓库 `fongmi/` 里的官方片源插件外，黄猫短剧没有授权任何第三方客户端、插件或「破解版」「去广告版」。本仓库不提供安装包。
 说明见 <https://www.huangmaodj.com/guide/huangguo-open-source>。
 
 ## 常见问题
