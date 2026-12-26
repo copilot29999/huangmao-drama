@@ -31,13 +31,26 @@
 
 给「影视 TV（FongMi）」这类播放器用的黄猫短剧官方片源，代码就在本仓库 [`fongmi/`](fongmi/)，可以直接看源码。
 
-配置地址：
+配置地址（影视 TV 5.9 及以上，已在 5.9.9 实测）：
 
 ```
 https://raw.githubusercontent.com/copilot29999/huangmao-drama/main/fongmi/huangmao_config.json
 ```
 
-用法：安卓装好影视 TV，在设置里启用 QuickJS 模组，把上面的地址填进「点播配置」。
+打不开时用加速地址：
+
+```
+https://cdn.jsdelivr.net/gh/copilot29999/huangmao-drama@main/fongmi/huangmao_config.json
+```
+
+用法：
+
+1. 安卓装好影视 TV；
+2. 设置 → 模块管理 → 安装 **QuickJS** 模块（不装会提示 QuickJS 未安装）；
+3. 设置 → 点播，填入上面的配置地址。
+
+旧版播放器（还在用全局 `req` 写法的版本）用这个配置：
+`https://raw.githubusercontent.com/copilot29999/huangmao-drama/main/fongmi/huangmao_legacy_config.json`
 
 - 内容：黄猫原创短剧，分推荐、最新、热播三个分类，支持搜索。
 - 只播放每部剧的**免费第 1 集**；后续剧集请到官网 <https://www.huangmaodj.com> 观看。
