@@ -52,6 +52,8 @@ https://cdn.jsdelivr.net/gh/copilot29999/huangmao-drama@main/fongmi/huangmao_con
 旧版播放器（还在用全局 `req` 写法的版本）用这个配置：
 `https://raw.githubusercontent.com/copilot29999/huangmao-drama/main/fongmi/huangmao_legacy_config.json`
 
+图文说明见官网：<https://www.huangmaodj.com/guide/tv-source>
+
 - 内容：黄猫原创短剧，分推荐、最新、热播三个分类，支持搜索。
 - 只播放每部剧的**免费第 1 集**；后续剧集请到官网 <https://www.huangmaodj.com> 观看。
 - 首次播放会自动建立一个游客身份（和打开官网时一样），不需要注册，不需要填任何信息。
@@ -63,7 +65,7 @@ https://cdn.jsdelivr.net/gh/copilot29999/huangmao-drama@main/fongmi/huangmao_con
 
 全部题材：<https://www.huangmaodj.com/tags>　排行榜：<https://www.huangmaodj.com/rankings>　黄猫原创：<https://www.huangmaodj.com/originals>
 
-## 使用指南与常见问题（25 篇）
+## 使用指南与常见问题（27 篇）
 
 | 标题 | 链接 |
 |---|---|
@@ -92,6 +94,8 @@ https://cdn.jsdelivr.net/gh/copilot29999/huangmao-drama@main/fongmi/huangmao_con
 | 成人短剧是什么？比擦边短剧更敢拍，黄猫短剧第1集免费看 | <https://www.huangmaodj.com/guide/adult-short-drama> |
 | 黃果短劇是什麼？怎麼看、要錢嗎、安全嗎，與同類平台黃貓短劇 | <https://www.huangmaodj.com/guide/huangguo-tw> |
 | AI Adult Short Dramas: What They Are and Where to Watch | <https://www.huangmaodj.com/guide/ai-adult-short-drama> |
+| 成人短剧片源配置：影视TV、TVBox 短剧源接口，黄猫官方一条地址 | <https://www.huangmaodj.com/guide/tv-source> |
+| 黄果短剧开源了是什么意思？GitHub 上的客户端是官方的吗 | <https://www.huangmaodj.com/guide/huangguo-open-source> |
 
 ## 关于 GitHub 上的第三方项目
 
