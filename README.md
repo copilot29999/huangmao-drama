@@ -65,7 +65,7 @@ https://cdn.jsdelivr.net/gh/copilot29999/huangmao-drama@main/fongmi/huangmao_con
 
 全部题材：<https://www.huangmaodj.com/tags>　排行榜：<https://www.huangmaodj.com/rankings>　黄猫原创：<https://www.huangmaodj.com/originals>
 
-## 使用指南与常见问题（27 篇）
+## 使用指南与常见问题（26 篇）
 
 | 标题 | 链接 |
 |---|---|
@@ -95,7 +95,6 @@ https://cdn.jsdelivr.net/gh/copilot29999/huangmao-drama@main/fongmi/huangmao_con
 | 黃果短劇是什麼？怎麼看、要錢嗎、安全嗎，與同類平台黃貓短劇 | <https://www.huangmaodj.com/guide/huangguo-tw> |
 | AI Adult Short Dramas: What They Are and Where to Watch | <https://www.huangmaodj.com/guide/ai-adult-short-drama> |
 | 成人短剧片源配置：影视TV、TVBox 短剧源接口，黄猫官方一条地址 | <https://www.huangmaodj.com/guide/tv-source> |
-| 黄果短剧开源了是什么意思？GitHub 上的客户端是官方的吗 | <https://www.huangmaodj.com/guide/huangguo-open-source> |
 
 ## 关于 GitHub 上的第三方项目
 
